@@ -18,31 +18,35 @@ The system collects ambient weather metrics (**Temperature, Relative Humidity, B
 
 ---
 
-## 📸 System Architecture & Visuals
+## 📸 System Architecture
 
-+------------------------------------------+
-                  |         P.E.M.S. Hardware System         |
-                  +------------------------------------------+
-                                       |
-               +-----------------------+-----------------------+
-               |                                               |
-               v                                               v
-[ Primary Networking Subsystem ]              [ Secondary Real-Time Sensor Subsystem ]
- • MCU: Seeed Studio XIAO nRF52840             • MCU: Seeed Studio XIAO SAMD21
- • Transceiver: Wio-SX1262 LoRa (915 MHz)      • Sensor: Plantower PMSA003I (PM2.5)
- • Protocol: Meshtastic Firmware (BLE/LoRa)    • Output: 16-LED NeoPixel Ring
- • Telemetry Sensor: BME280 (I2C)              • Features: Hardware Watchdog Timer (WDT),
- • Telemetry Target: Smartphone App / Mesh                    Duty-Cycle Management, C++ Logic
-               |                                               |
-               +-----------------------+-----------------------+
-                                       |
-                                       v
-                         [ Power & Enclosure ]
-                          • 3.7V 3000 mAh LiPo Battery + TP4056 USB-C
-                          • Mini DC-DC Boost Converter (3.7V -> 5V)
-                          • PLA Enclosure with 3M Velcro to mount anywhere
-                          
----
+```mermaid
+flowchart TD
+    CORE[P.E.M.S. Hardware System]
+
+    CORE --> NET[Primary Networking Subsystem]
+    CORE --> SENS[Secondary Sensor Subsystem]
+
+    subgraph NET [Primary MCU: Seeed XIAO nRF52840]
+        N1[Wio-SX1262 LoRa Module 915 MHz]
+        N2[Bosch BME280 Temp/Humidity/Press]
+        N3[Meshtastic Firmware BLE / LoRa Mesh]
+    end
+
+    subgraph SENS [Auxiliary Coprocessor: Seeed XIAO SAMD21]
+        S1[Plantower PMSA003I PM2.5 Sensor]
+        S2[16-LED NeoPixel AQI Status Ring]
+        S3[Hardware WDT & Duty-Cycle Control]
+    end
+
+    NET --> PWR[Power & Enclosure]
+    SENS --> PWR
+
+    subgraph PWR [Power Subsystem]
+        P1[3000 mAh LiPo Battery + TP4056]
+        P2[3.7V to 5V DC-DC Boost Converter]
+    end
+```
 
 ## ✨ Key Features & Technical Specifications
 
