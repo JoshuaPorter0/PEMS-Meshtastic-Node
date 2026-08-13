@@ -1,0 +1,72 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="ou48OXWnkvpT1Frdp3oH">
+    <mxGraphModel dx="1973" dy="666" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
+          <mxGeometry height="310" width="570" x="130" y="190" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 24px;&quot;&gt;P.E.M.S Node&lt;/font&gt;" vertex="1">
+          <mxGeometry height="30" width="309" x="250" y="160" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-22" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="g2X1x2gzIEJNXhqygIOY-4" value="Regulated 3.3 VDC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-26" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-3" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="g2X1x2gzIEJNXhqygIOY-5" value="Regulated 3.3 VDC">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Power Management Subsystem" vertex="1">
+          <mxGeometry height="60" width="120" x="200" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-25" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;" target="g2X1x2gzIEJNXhqygIOY-5" value="Sensor Data">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-4" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Sensor Acquisition Subsystem" vertex="1">
+          <mxGeometry height="60" width="120" x="470" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-5" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Processing &amp;amp; RF Communication (LoRa) Subsystem" vertex="1">
+          <mxGeometry height="60" width="120" x="344.5" y="370" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-24" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.25;exitY=1;exitDx=0;exitDy=0;" target="g2X1x2gzIEJNXhqygIOY-4" value="Weather Metrics">
+          <mxGeometry relative="1" x="-0.4545" y="-20" as="geometry">
+            <mxPoint as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-6" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Ambient Environment" vertex="1">
+          <mxGeometry height="60" width="120" x="510" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-21" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-7" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="g2X1x2gzIEJNXhqygIOY-3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-7" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="5V USB source or DC power supply" vertex="1">
+          <mxGeometry height="60" width="120" x="-20" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-19" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.25;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;" target="g2X1x2gzIEJNXhqygIOY-5" value="GPS location Data&lt;div&gt;User Messages&lt;/div&gt;">
+          <mxGeometry relative="1" x="-0.0484" y="35" as="geometry">
+            <mxPoint x="1" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Smartphone&amp;nbsp;&lt;div&gt;(Meshtastic App)&lt;/div&gt;" vertex="1">
+          <mxGeometry height="130" width="120" x="510" y="540" as="geometry" />
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-16" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-5" style="endArrow=classic;html=1;rounded=0;entryX=0.25;entryY=0;entryDx=0;entryDy=0;exitX=0.891;exitY=0.993;exitDx=0;exitDy=0;exitPerimeter=0;" target="g2X1x2gzIEJNXhqygIOY-8" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="530" y="360" as="sourcePoint" />
+            <mxPoint x="580" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-17" connectable="0" parent="g2X1x2gzIEJNXhqygIOY-16" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="Aggregated Sensor data&lt;div&gt;Meshtastic Communication Packets&lt;/div&gt;" vertex="1">
+          <mxGeometry relative="1" x="-0.0635" y="-1" as="geometry">
+            <mxPoint x="78" y="-22" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="g2X1x2gzIEJNXhqygIOY-23" edge="1" parent="1" source="g2X1x2gzIEJNXhqygIOY-6" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.75;exitY=1;exitDx=0;exitDy=0;entryX=0.941;entryY=-0.031;entryDx=0;entryDy=0;entryPerimeter=0;" target="g2X1x2gzIEJNXhqygIOY-4" value="PM2.5 Data">
+          <mxGeometry relative="1" x="-0.1322" y="-40" as="geometry">
+            <mxPoint x="40" y="40" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,282 @@
+\documentclass{article}
+\usepackage{graphicx} % Required for inserting images
+\usepackage{amsmath}
+
+\title{P.E.M.S. (Portable Environmental Mesh System)\\
+ECE 212 Summer -- Team 6}
+\author{
+Valeria Yanez Garcia\\
+Josh Porter\\
+Cristopher Bailey\\
+Lidya Hailu\\
+\vspace{0.5cm}
+{\small Scrum Leaders: Midrar Adham, Antonio Novelo, Tanner Robison
+}
+\date{July 10th 2026}
+}
+\begin{document}
+
+\maketitle
+\newpage 
+
+
+\section{Motivation and Introduction}
+
+Poor air quality and changing environmental conditions can pose serious health and safety risks for cyclists, commuters, construction workers, and other outdoor workers. Most helmets provide physical protection but do not monitor environmental hazards or alert users when conditions become unsafe. Additionally, communication infrastructure may not always be available during emergencies or in remote locations.
+
+To address this need, our team proposes the Portable Environmental Mesh System (P.E.M.S.), a helmet-mounted device that monitors environmental conditions and communicates critical information using LoRa technology. The system measures PM2.5 concentration, temperature, humidity, atmospheric pressure, and GPS location while providing alerts when unsafe conditions are detected.
+
+As our design process evolved, we explored several additional features to make the system more versatile and demonstrate a broader range of design possibilities. We considered making the device portable and expandable so it could be adapted for future applications. 
+
+We selected this project because it combines embedded systems, wireless communication, environmental sensing, and product design into a practical engineering solution. Unlike existing devices that focus on either environmental monitoring or communication, P.E.M.S. integrates both capabilities into a portable system. The project is technically challenging yet achievable within the course timeline, making it an excellent opportunity to apply engineering design principles while addressing a real-world safety problem.
+
+
+\section{Project Requirements}
+\subsection{Functional Decomposition - Level 0:}
+The Level 0 diagram characterizes the P.E.M.S. terminal as a single integrated black-box processor.
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\textwidth]{level0.png} 
+    \caption{Level 0 Functional Decomposition Diagram for the P.E.M.S.}
+    \label{fig:level_0}
+\end{figure}
+
+\subsubsection{Inputs:}
+\begin{itemize}
+    \item \textbf{Ambient Environment:} Physical air samples (PM2.5) detect by the sensors.
+    \item \textbf{Power Supply:} Energy from the 3000mAh LiPo battery.
+\end{itemize}
+\subsubsection{Outputs:}
+\begin{itemize}
+    \item \textbf{Visual Safety Alerts:} LED status green/red
+    \item \textbf{Off-Grid Telemetry:} Location data sent over LoRa.
+    \item \textbf{Emergency Communications:} SOS messages sent to the Meshtastic public channel.   
+\end{itemize}
+
+\subsection{Functional Decomposition - Level 1:}
+This context diagram represents the system as a single, centralized process block that interfaces directly with external entities and identifies the high-level inputs and outputs.
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\textwidth]{level1.png} 
+    \caption{Level 1 Functional Decomposition Diagram for the P.E.M.S.}
+    \label{fig:level_1}
+\end{figure}
+
+\subsection{Functions:} 
+\begin{enumerate}
+    \item \textbf{Humidity Correction} The system must include an algorithm to scale down the PM2.5 readings in high humidity to prevent inaccurate air quality data.
+    \item \textbf{Automated Safety Logic} The system must compare sensor data with the World Health Organization (WHO) safety limits. 
+    \item \textbf{Visual and Network Alarms} The system must have a blinking LED indicator and must automatically broadcast SOS messages to the mesh network if PM2.5 levels exceed safe thresholds.
+\end{enumerate}
+
+ \subsection{Functional Decomposition - Level 2:}
+ The level 2 diagram decomposes the main P.E.M.S. block to illustrate the expected internal modular architecture and sequential data flow. 
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\textwidth]{level2.png} 
+    \caption{Level 2 Functional Decomposition Diagram for the P.E.M.S.}
+    \label{fig:level_2}
+\end{figure}
+    Although this diagram shows a foundational structural framework for Level 2 functional decomposition, it is important to note that the exact engineering details and internal specifications are not yet fully finalized at this stage of the development. However, this layout represents how the team imagines the individual modules interacting to fulfill the system's core requirements.   
+
+\subsubsection{User Observation and Bench Testing}
+Observing commuters and outdoor workers from the region in Portland, the team discovered that target users cannot safely check their smartphone screens while actively navigating traffic or working. These observations drove the requirement for a physical blinking status LED system directly in the peripheral view of the helmet.
+
+Before the product is handed to the users, the hardware will undergo two bench tests: Power Isolation Test - multimeter verification confirming a steady, continuous 3.3 V rail output under maximum peak LoRa transmission loads. And Controlled Calibration Chamber Test: Enclosing the sensor pod in a sealed chamber alongside an industrial reference sensor to verify the relative humidity correction algorithm behaves accurately when scaling down high-humility particulate calculations.
+
+\subsection{Feature Prioritization and Pugh Matrix}
+
+Moving from the conceptual design phase into a 6-week implementation phase requires a rigorous re-evaluation of project scope. To determine which features will be prioritized across the upcoming three sprints, the team utilized a weighted Pugh Decision Matrix and unanimously agreed on values to give to each feature to better assess which to drop and prioritize.
+
+The evaluation criteria used the following: Timeline Feasibility (Weight: 5) ensures that the feature can be coded, PCB-routed, and debugged within 6 weeks. Core Technical Value (Weight: 4) evaluates the feature's alignment with electrical/computer engineering coursework (RF communication, power, PCB design, software development in C). System Reliability (Weight: 4) accounts for survival in an outdoor, high-vibration environment, and Cost Impact (Weight: 3) ensures adherence to the prototype budget. Features are scored on a scale of 1 (Poor/High Risk) to 5 (Excellent/Low Risk).
+
+The total score is computed by taking the score assigned to each column, multiplying it by the Weight of that column, and adding it for each column of a proposed feature.
+
+\begin{table}[h!]
+\centering
+\caption{Pugh Decision Matrix for Feature Prioritization}
+\label{tab:pugh_matrix}
+\vspace{0.2cm}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{|l|c|c|c|c|c|l|}
+\hline
+\textbf{Proposed Feature} & \textbf{\begin{tabular}[c]{@{}c@{}}Feasibility\\ (Weight: 5)\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Tech Value\\ (Weight: 4)\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Reliability\\ (Weight: 4)\end{tabular}} & \textbf{\begin{tabular}[c]{@{}c@{}}Cost Impact\\ (Weight: 3)\end{tabular}} & \textbf{Total Score} & \textbf{Decision} \\ \hline
+LoRa Mesh Routing (HT-RA62) & 5 & 5 & 4 & 4 & \textbf{73} & \textbf{Prioritize} \\ \hline
+Custom 2-Layer PCB & 4 & 5 & 5 & 4 & \textbf{72} & \textbf{Prioritize} \\ \hline
+I2C Sensor Array (BME \& PM2.5) & 5 & 4 & 4 & 4 & \textbf{69} & \textbf{Prioritize} \\ \hline
+Weatherproof PETG Enclosure & 4 & 3 & 5 & 5 & \textbf{67} & \textbf{Prioritize} \\ \hline
+Standalone Hardware GPS & 3 & 4 & 4 & 3 & \textbf{56} & Secondary \\ \hline
+Custom Background App Logging & 2 & 4 & 3 & 5 & \textbf{53} & Secondary \\ \hline
+Solar Skin Array Integration & 1 & 3 & 2 & 2 & \textbf{31} & Drop \\ \hline
+Bluetooth Audio Speaker & 2 & 1 & 2 & 3 & \textbf{31} & Drop \\ \hline
+Physical Onboard Keyboard & 1 & 2 & 1 & 3 & \textbf{26} & Drop \\ \hline
+\end{tabular}%
+}
+\end{table}
+
+\subsubsection{Justification of Results}
+The quantitative results of the Pugh Matrix clearly dictate the engineering scope for the ECE 212 sprints. Core architectural components—such as the custom PCB, LoRa RF network, and I2C environmental sensors—scored exceptionally high (67–73 points) due to their direct alignment with fundamental hardware design and high reliability. 
+
+Conversely, highly complex peripheral features proposed during the ideation phase, such as the flexible Solar Skin Array (31 points) and the physical onboard keyboard (26 points), scored critically low. These features introduce massive mechanical waterproofing liabilities (low reliability) and require extensive custom driver development that violates the 6-week feasibility constraint. Therefore, to ensure a robust, highly polished final deliverable, the team has explicitly cut the solar array, custom background app, speaker, and keyboard from the active implementation backlog, focusing entirely on a hardened, sensor-rich communication node.
+ \subsection{Performance:}
+ To prove the functions previously discussed, we will know the P.E.M.S. is a success when its real-world performance matches up with the blocks in our Level 1 functional decomposition diagram. The system must work smoothly as a fully interactive, tactical handheld terminal. To make sure it does, we plan to field-test it along different routes in Portland to see how the sensors collect data in different outdoor conditions. Here is a breakdown of how each function will be measured. 
+ \begin{enumerate}
+    \item \textbf{Plantower PM2.5 sensor testing} The PM2.5 sensor will be tested by burning solder lead next to it and verifying that the particulate matter counter increases.
+    \item \textbf{BME280 Weatheer Sensor Testing} the BME280 weather metrics will be tested by comparing them to the public weather node at the Tom McCall waterfront and verifying the readings are within 3\%.
+    \item \textbf{Humidity Correction} The system must effectively scale down PM2.5 readings in humid environments, filtering out environmental noise to prevent false air quality alarms.
+    \item \textbf{Automated Safety Logic} The system must accurately compare live data against WHO safety limits and identify when the threshold has been exceeded.
+    \item \textbf{Visual and Network Alarms} The LED must switch from blinking green (safe) to red (unsafe). It must also broadcast an SOS message to the public channel that includes the user's GPS coordinates.
+\end{enumerate}
+
+ \subsection{Constraints:}
+\begin{itemize}
+    \item \textbf{Power Consumption}
+    Continuous ambient air sensing and persistent LoRa communication require strict power efficiency. The system must operate reliably on a compact battery pack during extended field deployments.  
+    \item \textbf{Processing Power and Memory}
+    The micro-controller must simultaneously manage sensor data acquisition, execute calibration algorithms, and handle the network stack. Operating within these hardware limits requires highly optimized code to prevent system lag.
+    \item \textbf{Environmental Hazards}
+    The device faces strict weatherproofing requirements for outdoor field-testing in unpredictable weather. The enclosure must protect internal electronics from moisture without blocking the airflow needed for accurate sampling.
+    \item \textbf{Ordering Parts}
+    Sourcing specialized components can lead to long shipping days that will delay our prototyping phase and the field-testing timeline,
+\end{itemize}
+
+\section{Project Implementation}
+
+\subsection{General Timeline and Sprint Backlog Assignments}
+The execution schedule is synchronized with the fixed course timeline over three two-week sprints. Tasks are dynamically divided among team members based on their specific technical engineering strengths.
+\begin{itemize}
+    \item \textbf{Christopher's Strengths:} Coding, CAD modeling, and embedded microcontroller systems.
+    \item \textbf{Josh's Strengths:} Computer networking, creative problem solving, prompt engineering, and hardware systems design.
+    \item \textbf{Valeria's Strengths:} Circuit design, hardware debugging, systems architecture, and UX layout design.
+    \item \textbf{Lidya's Strengths:} Circuit design, physical hardware debugging, and rapid breadboarding protocols.
+\end{itemize}
+
+\begin{figure}[h]
+    \centering
+    \includegraphics[width=1\textwidth]{Roadmap.png} 
+    \caption{Github Generated Gantt Chart (Roadmap) of Project Sprints}
+    \label{fig:roadmap}
+\end{figure}
+
+\paragraph{Sprint 1: Breadboard Proof-of-Concept (July 6 -- July 17)} 
+The primary objective of Sprint 1 is to validate all core RF links and sensor communication channels on a physical breadboard assembly prior to layout tape-out.
+\begin{itemize}
+    \item \textbf{Issue 1: Component Pin Soldering \& Hardware Prep (Target: July 8) -- Assigned to: Lidya \& Valeria} \\
+    Solder male header pins onto the WaveShare Core1262 LoRa module, prep battery leads, and clear the pre-soldered Seeed Studio XIAO for breadboard insertion. \textit{Done Criteria:} Peripheral boards snap cleanly into a standard breadboard without loose connections.
+    \item \textbf{Issue 2: Power Loop Isolation (Target: July 10) -- Assigned to: Josh \& Lidya} \\
+ Connect the TP4056 charger module to the Seeed Studio XIAO power pins and establish a master $3.3\text{ V}$ common rail to supply the peripheral subsystems safely. \textit{Done Criteria:} Multimeter probes verify a steady $3.3\text{ V}$ output at all peripheral sensor power pins under battery power.
+    \item \textbf{Issue 3: Meshtastic Firmware Deployment \& BLE Link Verification (Target: July 12) -- Assigned to: Christopher} \\
+    Flash the Seeed Studio XIAO nRF52840 with the latest stable Meshtastic firmware archive over USB and verify Bluetooth Low Energy smartphone pairing . \textit{Done Criteria:} The node shows active within the smartphone Meshtastic application GUI with a stable wireless link .
+    \item \textbf{Issue 4: Shared I2C Sensor Bus Data Verification (Target: July 15) -- Assigned to: Valeria} \\
+    Route the BME280 and Plantower PMSA003I communication lines directly to pins P0.04 (SDA) and P0.05 (SCL) on the XIAO and update firmware tracking configurations . \textit{Done Criteria:} Raw temperature, humidity, pressure, and particulate metrics stream live on the mobile app interface.
+    \item \textbf{Issue 5: Baseline 3D Helmet Geometry Shell \& Component Dimensioning (Target: July 17) -- Assigned to: Christopher} \\
+    Source 3D CAD files for the helmet shell chassis and map physical footprint bounds of the breadboard assembly and battery to isolate clearance limits. \textit{Done Criteria:} A 3D CAD modeling layout is compiled showing exact spatial component constraints.
+\end{itemize}
+
+\paragraph{Sprint 2: PCB Design \& Mechanical Sled Ride-Testing (July 20 -- July 31)}
+This sprint tracks parallel development paths: finalizing the custom schematic design in KiCad while running structural mobile testing on the breadboard carrier framework.
+\begin{itemize}
+    \item \textbf{Issue 6: KiCad Mainboard Schematic Capture \& ERC Optimization (Target: July 23) -- Assigned to: Josh}
+    Draft the system schematic in KiCad, mapping the shared $\text{I}^2\text{C}$ bus lines, the SPI link lines for the WaveShare Core1262 transceiver, and the standalone PM2.5 LED warning indicator. \textit{Done Criteria:} Schematic capture successfully passes the KiCad Electrical Rules Check with zero warnings or unmapped nets.
+    \item \textbf{Issue 7: Design \& Fabrication of Internal Breadboard Carrier Sled (Target: July 24) -- Assigned to: Valeria} 
+    Model and 3D print a rigid mounting baseplate to secure the working breadboard, battery, and sensor pod tightly inside the helmet with 3M Dual Lock fasteners. \textit{Done Criteria:} The entire experimental assembly remains fixed when turned upside down or shaken gently, preventing pulled wires during field testing.
+    \item \textbf{Issue 8: KiCad 2-Layer PCB Layout Routing (Target: July 27) -- Assigned to: Christopher}
+    Import netlists into a 2-layer PCB footprint layout, routing sensitive data links at standard trace widths and expanding power traces from the TP4056 to support transmission draws. \textit{Done Criteria:} Layout passes the absolute manufacturer Design Rule Check matching JLCPCB production parameters.
+    \item \textbf{Issue 9: Weatherproof PETG Outer Helmet Housing Print v1.0 (Target: July 29) -- Assigned to: Christopher}
+    Fabricate the aerodynamic outer protective housing using rugged, outdoor-grade PETG filament, adding custom slots for the Plantower air-intake vent. \textit{Done Criteria:} Outer shell houses the internal carrier sled and attaches cleanly to the helmet frame without shifting.
+    \item \textbf{Issue 10: Environmental Mesh Node Ride-Testing \& Telemetry Validation (Target: July 30) -- Assigned to: Lidya}
+    Mount the complete structural carrier frame inside the outer housing and mount it onto a test bicycle to run real-world regional tracking trials across Portland. \textit{Done Criteria:} Automated telemetry logs prove packets dynamically refresh at regular intervals with active GPS coordinates attached.
+    \item \textbf{Issue 11: Production PCB Manufacturing Tape-Out (Target: July 31) -- Assigned to: Lidya}
+    Export finalized layout files as Gerber and Excellon archive zip directories and place the fabrication order using expedited 3-5 day air shipping logistics. \textit{Done Criteria:} Order tracking documentation confirms fabrication setup has initiated with delivery scheduled for the opening days of Sprint 3.
+\end{itemize}
+
+\paragraph{Sprint 3: PCB Assembly, System Integration \& Field Demos (Aug 3 -- Aug 14)}
+The final development cycle centers on populating the custom manufacturing boards, applying complete mechanical weatherproofing seals, and finalizing multi-node field range validation.
+\begin{itemize}
+    \item \textbf{Issue 12: Custom PCB Solder Assembly and Continuity Inspection (Target: Aug 6) -- Assigned to: Lidya \& Valeria}
+    Hand-solder low-profile pin sockets onto the custom PCB mainboard, unseat the Seeed Studio micro and LoRa chips from the breadboard carrier, and seat them directly into the PCB. \textit{Done Criteria:} Multimeter continuity testing verifies zero power-to-ground short circuits across the boards.
+    \item \textbf{Issue 13: Final Firmware Optimization \& Threshold Logic Mapping (Target: Aug 8) -- Assigned to: Josh} 
+    Optimize packet transmission timing thresholds to extend battery lifecycle and finalize the safety threshold logic routing for the blinking status LED indicator. \textit{Done Criteria:} System operates cleanly as an independent Meshtastic communication network terminal, auto-triggering alert indicators.
+    \item \textbf{Issue 14: Mechanical Integration \& Shell Gasket Weatherproofing (Target: Aug 10) -- Assigned to: Christopher} 
+    Mount the populated custom mainboard into the refined PETG protective outer pod housing and apply form-fitting silicone sealing gaskets along joint boundaries. \textit{Done Criteria:} Electronics package is isolated from environmental water hazards while keeping air channels open.
+    \item \textbf{Issue 15: Full Network Range and Stress Field Testing (Target: Aug 12) -- Assigned to: All team}
+    Conduct systematic outdoor long-range transmission sweeps with external stationary mesh nodes to check receiver sensitivity boundaries at 915 MHz. \textit{Done Criteria:} A quantitative range data log is compiled tracking link reliability and telemetry structural performance.
+    \item \textbf{Issue 16: Presentation Code Freeze \& Repository Documentation (Target: Aug 14) -- Assigned to: All team}
+    Perform a complete repository code freeze, upload finalized KiCad schematic assets and bill of materials formatting, and assemble presentation slides. \textit{Done Criteria:} Codebase is securely locked down and the working physical hardware prototype passes all engineering validation goals.
+\end{itemize}
+
+
+\subsection{Preliminary Product Backlog}
+The following items define the complete technical scope we intend to build and validate over the implementation period:
+\begin{itemize}
+    \setlength{\itemsep}{0pt}
+    \item Assemble a functioning breadboard prototype establishing LoRa transmission.
+    \item Design, manufacture, and hand-solder a custom printed circuit board (PCB).
+    \item 3D print aerodynamic, weather-resistant PETG helmet enclosures.
+    \item Integrate the BME280 weather sensor and PMSA003I particulate air quality sensor.
+    \item Develop an onboard power monitoring circuit (INA219) to track battery health.
+    \item Implement a physical onboard text keyboard for independent device messaging.
+    \item Integrate a flexible Solar Skin charging array to extend daytime battery life.
+    \item Add a Bluetooth-connected speaker directly to the nRF52840 microcontroller.
+    \item Program a custom background smartphone app to log historical data trends outside of the standard Meshtastic application.
+\end{itemize}
+
+
+\subsection{Financial Estimates}
+Our financial model accounts for the fully-loaded P.E.M.S. architecture, which acts as a smart, portable, environmental monitoring communication device. The unit cost includes the core communications array (nRF52840, HT-RA62), environmental sensors, and the advanced feature set including the flexible solar skin, physical keyboard matrix, onboard power telemetry ICs, and Bluetooth audio components. Fixed costs cover custom PCB setup fees, 3D printing filament, and specialized surface-mount soldering supplies.
+
+\begin{table}[h!]
+\centering
+\caption{Estimated Product Costs and Break-Even Analysis}
+\vspace{0.2cm}
+\begin{tabular}{|l|r|}
+\hline
+\textbf{Financial Metric} & \textbf{Estimated Value} \\ \hline
+Unit Cost (Loaded BOM per device) & \$115.00 \\ \hline
+Fixed Costs (R\&D, Tools, PCB Manufacturing Setup) & \$160.00 \\ \hline
+Target Retail Price & \$120.5 \\ \hline
+Profit Margin per Unit & \$5.52 \\ \hline
+Break-Even Unit Volume & 29 Units \\ \hline
+\end{tabular}
+\end{table}
+
+By positioning P.E.M.S. as a highly accessible off-grid environmental tracking tool at a retail price of \$120.50, we achieve a gross margin of \$5.50 per unit. To amortize the \$160.00 in fixed development costs, the project clears its break-even threshold at 29 units. This strategic pricing model drastically lowers the barrier to entry for consumers, allowing the product to capture a larger market share while scaling to financial viability during the initial extended production run and expanding the resiliency of the Meshtastic network.
+
+
+\section{Summary}
+The Portable Environmental Mesh System (P.E.M.S.) is designed to improve safety for cyclists, commuters, construction workers, and outdoor workers by combining environmental sensing, GPS, and wearable protection into one helmet-mounted device. The main purpose of this project is to detect unsafe environmental conditions, especially poor air quality, and send that information over a LoRa-based Meshtastic network when normal communication infrastructure may not be available. 
+
+The most important part of this proposal is that P.E.M.S. is not just a helmet accessory, but a complete embedded system. It will use sensors to measure PM2.5 concentration, temperature, humidity, pressure, and GPS location. These readings will be processed by the system and transmitted through LoRa communication so that users or team members can receive alerts when environmental conditions become unsafe. This makes the project useful for real-world situations where air quality, location tracking, and emergency communication are important. Unlike stationary environmental monitoring systems, P.E.M.S. can move with the user and collect data from different locations. This allows the device to provide more useful localized information, especially for people traveling through changing environments. The helmet-mounted design also makes the project practical because it keeps the system attached to something the user may already be wearing for safety. 
+
+An important part of this proposal was balancing the project scope so that P.E.M.S. would be challenging enough to demonstrate meaningful engineering design, but not so difficult that it could not be completed within the 7-week course timeline. Our team originally considered several advanced features, including solar charging, a physical keyboard, Bluetooth audio, and custom app logging. However, after evaluating the project using the Pugh Decision Matrix, we decided to focus on the most important and achievable features: LoRa mesh communication, environmental sensing, a custom PCB, and a weather-resistant enclosure. This helped us avoid making the project too simple while also preventing the scope from becoming unrealistic. By narrowing the design to the features that best support the main safety goal of P.E.M.S., we created a project that is technically challenging, useful, and possible to complete within the available time. . 
+
+\vspace{1em}
+\renewcommand{\refname}{\normalsize References}
+\begin{thebibliography}{9}
+\bibitem{nrf52840}
+Nordic Semiconductor, ``nRF52840 Product Specification v1.7,'' \textit{Nordic Semiconductor}, 2021. [Online]. Available: https://infocenter.nordicsemi.com.
+\bibitem{lora_alliance}
+LoRa Alliance, ``LoRaWAN Specification v1.0.4,'' \textit{LoRa Alliance}, 2020. [Online]. Available: https://lora-alliance.org/resource-hub/lorawan-104-specification.
+\end{thebibliography}
+
+\section{Signatures}
+
+All team members contributed to this report, read it and agreed with its contents. It represents our original work with all references cited.
+
+\vspace{1cm} 
+
+\noindent {\fontfamily{pzc}\selectfont \LARGE Chris Bailey}
+
+\vspace{0.7cm} 
+
+\noindent {\fontfamily{pzc}\selectfont \LARGE Joshua Porter}
+
+\vspace{0.7cm} 
+
+\noindent {\fontfamily{pzc}\selectfont \LARGE Lidya Hailu}
+
+\vspace{0.7cm} 
+
+\noindent {\fontfamily{pzc}\selectfont \LARGE Valeria Yanez Garcia}
+\end{document}

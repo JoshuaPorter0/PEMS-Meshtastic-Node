@@ -1,0 +1,1148 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<project>
+  <fileVersion>
+    <major>6</major>
+    <minor>1</minor>
+    <build>0</build>
+  </fileVersion>
+  <title>New Project</title>
+  <author>feathers</author>
+  <width value="29.0" unit="cm"/>
+  <height value="21.0" unit="cm"/>
+  <gridSpacing value="0.1" unit="in"/>
+  <dotSpacing>1</dotSpacing>
+  <components>
+    <diylc.boards.PerfBoard>
+      <id>c17968f4-d334-4d7f-acaf-09677d3207b5</id>
+      <name>Board1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="1.3675" y="3.5075"/>
+        <point x="2.4625" y="1.0225"/>
+      </controlPoints>
+      <firstPoint x="1.3675" y="1.0225"/>
+      <secondPoint x="2.4625" y="3.5075"/>
+      <boardColor hex="1c871e"/>
+      <borderColor hex="2a7c0c"/>
+      <coordinateColor hex="b6b6b6"/>
+      <xType>Letters</xType>
+      <coordinateOrigin>Bottom_Left</coordinateOrigin>
+      <coordinateDisplay>One_Side</coordinateDisplay>
+      <yType>Numbers</yType>
+      <length value="27.813" unit="mm"/>
+      <width value="63.119" unit="mm"/>
+      <mode>TwoPoints</mode>
+      <boardUndersideDisplay>NONE</boardUndersideDisplay>
+      <undersideOffset value="0.1" unit="in"/>
+      <undersideTransparency>true</undersideTransparency>
+      <spacing value="0.1" unit="in"/>
+      <padColor hex="f2b094"/>
+    </diylc.boards.PerfBoard>
+    <diylc.electromechanical.PinHeader>
+      <id>8aa99d3c-83d6-4da3-94a5-2d0934f8a37d</id>
+      <name>PH1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.465" y="2.715"/>
+        <point x="1.465" y="2.815"/>
+        <point x="1.465" y="2.915"/>
+        <point x="1.465" y="3.015"/>
+        <point x="1.465" y="3.115"/>
+        <point x="1.465" y="3.215"/>
+        <point x="1.465" y="3.315"/>
+        <point x="1.465" y="3.415"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>8</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>269913ab-6a3b-4821-ab36-63261ac3ae40</id>
+      <name>PH2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="1.465" y="2.515"/>
+        <point x="1.465" y="2.415"/>
+        <point x="1.465" y="2.315"/>
+        <point x="1.465" y="2.215"/>
+        <point x="1.465" y="2.115"/>
+        <point x="1.465" y="2.015"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>6</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>4807ea99-384a-4a10-aea4-c1449d39d0b0</id>
+      <name>PH3</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.07" y="1.82"/>
+        <point x="2.07" y="1.92"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>2</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>d0c10335-bc21-4077-9a69-47acab7592f9</id>
+      <name>PH4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.37" y="1.825"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>944f3553-e5de-4315-a728-342185e3dda3</id>
+      <name>PH5</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.37" y="2.215"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>4249854b-e1be-40ef-95ba-cc30d34b0c22</id>
+      <name>PH6</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.475" y="1.62"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>9df0dce1-8a6a-4b30-87a9-5443cedccf00</id>
+      <name>PH7</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.47" y="1.125"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>0986aec3-1b35-42cd-98cf-19abf911d10a</id>
+      <name>PH9</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.37" y="1.62"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>144179be-7f34-4cc5-a731-43f9ae1926e4</id>
+      <name>PH10</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.665" y="2.22"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>bf05394d-e58a-4809-b440-0a0f25fcce0c</id>
+      <name>PH8</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.87" y="2.42"/>
+        <point x="1.87" y="2.52"/>
+        <point x="1.87" y="2.62"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>3</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.semiconductors.DIL__IC>
+      <id>84fce76b-5276-408d-9065-9f95577d3fd0</id>
+      <name>Plantower</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_16</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="0.3" unit="in"/>
+      <controlPoints>
+        <point x="1.15" y="2.715"/>
+        <point x="1.15" y="2.815"/>
+        <point x="1.15" y="2.915"/>
+        <point x="1.15" y="3.015"/>
+        <point x="1.15" y="3.115"/>
+        <point x="1.15" y="3.215"/>
+        <point x="1.15" y="3.315"/>
+        <point x="1.15" y="3.415"/>
+        <point x="1.45" y="2.715"/>
+        <point x="1.45" y="2.815"/>
+        <point x="1.45" y="2.915"/>
+        <point x="1.45" y="3.015"/>
+        <point x="1.45" y="3.115"/>
+        <point x="1.45" y="3.215"/>
+        <point x="1.45" y="3.315"/>
+        <point x="1.45" y="3.415"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.electromechanical.DIPSwitch>
+      <id>68d0360b-c120-4abd-8fb8-b76002c89d21</id>
+      <name>SW1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>_270</orientation>
+      <switchCount>_1</switchCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="3.62" unit="mm"/>
+      <controlPoints>
+        <point x="2.475" y="2.08"/>
+        <point x="2.475" y="1.93748031"/>
+      </controlPoints>
+      <display>NONE</display>
+      <bodyColor hex="e84e46"/>
+      <borderColor hex="a23631"/>
+      <labelColor hex="ffffff"/>
+      <tickColor hex="ffffff"/>
+      <width value="5.16" unit="mm"/>
+    </diylc.electromechanical.DIPSwitch>
+    <diylc.semiconductors.DIL__IC>
+      <id>ca9ad64c-adc7-47e3-8c16-3fef8c14d0ff</id>
+      <name>Boost</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_6</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="13.0" unit="mm"/>
+      <controlPoints>
+        <point x="1.865" y="2.425"/>
+        <point x="1.865" y="2.525"/>
+        <point x="1.865" y="2.625"/>
+        <point x="2.375" y="2.425"/>
+        <point x="2.375" y="2.525"/>
+        <point x="2.375" y="2.625"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.semiconductors.DIL__IC>
+      <id>1a00965a-48ae-43d3-a237-85f3f71ce30b</id>
+      <name>BME280</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_12</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="0.3" unit="in"/>
+      <controlPoints>
+        <point x="1.16" y="2.015"/>
+        <point x="1.16" y="2.115"/>
+        <point x="1.16" y="2.215"/>
+        <point x="1.16" y="2.315"/>
+        <point x="1.16" y="2.415"/>
+        <point x="1.16" y="2.515"/>
+        <point x="1.46" y="2.015"/>
+        <point x="1.46" y="2.115"/>
+        <point x="1.46" y="2.215"/>
+        <point x="1.46" y="2.315"/>
+        <point x="1.46" y="2.415"/>
+        <point x="1.46" y="2.515"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.semiconductors.DIL__IC>
+      <id>bf2d8bed-5801-4961-abb6-7a24f5a0bbca</id>
+      <name>Charger</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_14</pinCount>
+      <pinSpacing value="2.18" unit="mm"/>
+      <rowSpacing value="22.5" unit="mm"/>
+      <controlPoints>
+        <point x="1.47" y="1.11"/>
+        <point x="1.47" y="1.195"/>
+        <point x="1.47" y="1.28"/>
+        <point x="1.47" y="1.365"/>
+        <point x="1.47" y="1.455"/>
+        <point x="1.47" y="1.54"/>
+        <point x="1.47" y="1.625"/>
+        <point x="2.355" y="1.11"/>
+        <point x="2.355" y="1.195"/>
+        <point x="2.355" y="1.28"/>
+        <point x="2.355" y="1.365"/>
+        <point x="2.355" y="1.455"/>
+        <point x="2.355" y="1.54"/>
+        <point x="2.355" y="1.625"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.misc.BatterySymbol>
+      <id>713ec14f-eca4-4ff8-a20b-204fdd5df4a5</id>
+      <name>B1</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <length value="0.05" unit="in"/>
+      <width value="0.15" unit="in"/>
+      <points>
+        <point x="1.665" y="1.725"/>
+        <point x="1.665" y="1.215"/>
+        <point x="1.555" y="1.47"/>
+      </points>
+      <borderColor hex="0000ff"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="000000"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <labelPosition>ABOVE</labelPosition>
+      <value>Battery</value>
+      <voltageNew value="9.0" unit="V"/>
+    </diylc.misc.BatterySymbol>
+    <diylc.boards.PerfBoard>
+      <id>ab8c5ba5-8b85-4cfa-ad57-bd8e9bf244c1</id>
+      <name>Board2</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="3.01" y="1.025"/>
+        <point x="5.84" y="3.34"/>
+      </controlPoints>
+      <firstPoint x="3.01" y="1.025"/>
+      <secondPoint x="5.84" y="3.34"/>
+      <boardColor hex="1c871e"/>
+      <borderColor hex="2a7c0c"/>
+      <coordinateColor hex="b6b6b6"/>
+      <xType>Numbers</xType>
+      <coordinateOrigin>Top_Left</coordinateOrigin>
+      <coordinateDisplay>One_Side</coordinateDisplay>
+      <yType>Numbers</yType>
+      <length value="71.882" unit="mm"/>
+      <width value="58.800999999999995" unit="mm"/>
+      <mode>TwoPoints</mode>
+      <boardUndersideDisplay>NONE</boardUndersideDisplay>
+      <undersideOffset value="0.1" unit="in"/>
+      <undersideTransparency>false</undersideTransparency>
+      <spacing value="0.1" unit="in"/>
+      <padColor hex="f2b094"/>
+    </diylc.boards.PerfBoard>
+    <diylc.electromechanical.PinHeader>
+      <id>d0c8c4b5-22da-4280-815f-a83626799341</id>
+      <name>PH11</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="2.37" y="1.13"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.shapes.Polygon>
+      <id>c0603fd5-52c0-499f-9682-26981535f7bf</id>
+      <name>USB</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <controlPoints>
+        <point x="2.28833333" y="1.28166667"/>
+        <point x="2.28833333" y="1.48666667"/>
+        <point x="2.51833333" y="1.48666667"/>
+        <point x="2.52333333" y="1.28666667"/>
+      </controlPoints>
+      <firstPoint x="2.28833333" y="1.28166667"/>
+      <secondPoint x="2.28833333" y="1.48666667"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="0.2" unit="mm"/>
+      <pointCount>_4</pointCount>
+    </diylc.shapes.Polygon>
+    <diylc.electromechanical.PinHeader>
+      <id>78097832-d789-42a2-a8bf-d22b52e1a02b</id>
+      <name>PH12</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="1.66" y="3.435"/>
+        <point x="1.66" y="3.335"/>
+        <point x="1.66" y="3.235"/>
+        <point x="1.66" y="3.135"/>
+        <point x="1.66" y="3.035"/>
+        <point x="1.66" y="2.935"/>
+        <point x="1.66" y="2.835"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>67f5d12b-6e26-4feb-883a-ebc72eca2bd9</id>
+      <name>PH13</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[12]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="2.275" y="3.435"/>
+        <point x="2.275" y="3.335"/>
+        <point x="2.275" y="3.235"/>
+        <point x="2.275" y="3.135"/>
+        <point x="2.275" y="3.035"/>
+        <point x="2.275" y="2.935"/>
+        <point x="2.275" y="2.835"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>8bc85284-16aa-4a34-bde2-6cdd7f2277fe</id>
+      <name>PH14</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.765" y="2.125"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>502656ab-f8e4-4413-8d01-ff015cd6591e</id>
+      <name>PH15</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="1.865" y="2.225"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.misc.PCBText>
+      <id>ce3b7e3f-4b63-4608-bdd6-e2b84dbde3bf</id>
+      <name>L1</name>
+      <point x="2.42" y="1.385"/>
+      <text>USB-C</text>
+      <font name="Courier New Bold" size="15" style="1"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>DEFAULT</orientation>
+      <layer>_1</layer>
+    </diylc.misc.PCBText>
+    <diylc.semiconductors.DIL__IC>
+      <id>2fa7a972-de9b-4c35-a3c1-0e326867e288</id>
+      <name>XIAO Seeed/LoRa</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>_180</orientation>
+      <pinCount>_14</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="15.27" unit="mm"/>
+      <controlPoints>
+        <point x="2.255" y="3.43"/>
+        <point x="2.255" y="3.33"/>
+        <point x="2.255" y="3.23"/>
+        <point x="2.255" y="3.13"/>
+        <point x="2.255" y="3.03"/>
+        <point x="2.255" y="2.93"/>
+        <point x="2.255" y="2.83"/>
+        <point x="1.655" y="3.43"/>
+        <point x="1.655" y="3.33"/>
+        <point x="1.655" y="3.23"/>
+        <point x="1.655" y="3.13"/>
+        <point x="1.655" y="3.03"/>
+        <point x="1.655" y="2.93"/>
+        <point x="1.655" y="2.83"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.electromechanical.PinHeader>
+      <id>57755375-d508-492d-aa75-95d182465a6b</id>
+      <name>PH16</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="5.71" y="1.13"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="ff0000"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>d35ccf89-8264-4dc1-9158-f756d02c96b2</id>
+      <name>PH17</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[10]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="4.9" y="1.84"/>
+        <point x="4.9" y="1.74"/>
+        <point x="4.9" y="1.64"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>3</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.DIPSwitch>
+      <id>52d18ed9-f59d-4ba9-a60e-43a5efde6fd9</id>
+      <name>SW2</name>
+      <alphaPercent reference="../../diylc.electromechanical.DIPSwitch/alphaPercent"/>
+      <value></value>
+      <orientation>_180</orientation>
+      <switchCount>_1</switchCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="3.62" unit="mm"/>
+      <controlPoints>
+        <point x="4.94125984" y="0.97374016"/>
+        <point x="4.79874016" y="0.97374016"/>
+      </controlPoints>
+      <display>NONE</display>
+      <bodyColor hex="e84e46"/>
+      <borderColor hex="a23631"/>
+      <labelColor hex="ffffff"/>
+      <tickColor hex="ffffff"/>
+      <width value="5.16" unit="mm"/>
+    </diylc.electromechanical.DIPSwitch>
+    <diylc.semiconductors.DIL__IC>
+      <id>db40a2bd-d25e-4443-8de1-88509e539333</id>
+      <name>Booster</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>_180</orientation>
+      <pinCount>_6</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="13.0" unit="mm"/>
+      <controlPoints>
+        <point x="4.895" y="1.84"/>
+        <point x="4.895" y="1.74"/>
+        <point x="4.895" y="1.64"/>
+        <point x="4.385" y="1.84"/>
+        <point x="4.385" y="1.74"/>
+        <point x="4.385" y="1.64"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.misc.BatterySymbol>
+      <id>ab1701e4-5f22-49fa-8f79-28b58fda004e</id>
+      <name>B2</name>
+      <alphaPercent reference="../../diylc.misc.BatterySymbol/alphaPercent"/>
+      <length value="0.05" unit="in"/>
+      <width value="0.15" unit="in"/>
+      <points>
+        <point x="5.195" y="1.87"/>
+        <point x="5.215" y="1.15"/>
+        <point x="5.09504241" y="1.50694562"/>
+      </points>
+      <borderColor hex="0000ff"/>
+      <labelColor hex="000000"/>
+      <leadColor hex="000000"/>
+      <display>NAME</display>
+      <flipStanding>false</flipStanding>
+      <labelOriantation>Directional</labelOriantation>
+      <moveLabel>false</moveLabel>
+      <hideShortLeads>false</hideShortLeads>
+      <labelPosition>ABOVE</labelPosition>
+      <value>Battery</value>
+      <voltageNew value="9.0" unit="V"/>
+    </diylc.misc.BatterySymbol>
+    <diylc.semiconductors.DIL__IC>
+      <id>44fe63c4-f6df-4f42-ae24-05f4f7a9848e</id>
+      <name>nRF</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>_180</orientation>
+      <pinCount>_14</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="15.27" unit="mm"/>
+      <controlPoints>
+        <point x="5.715" y="2.93"/>
+        <point x="5.715" y="2.83"/>
+        <point x="5.715" y="2.73"/>
+        <point x="5.715" y="2.63"/>
+        <point x="5.715" y="2.53"/>
+        <point x="5.715" y="2.43"/>
+        <point x="5.715" y="2.33"/>
+        <point x="5.115" y="2.93"/>
+        <point x="5.115" y="2.83"/>
+        <point x="5.115" y="2.73"/>
+        <point x="5.115" y="2.63"/>
+        <point x="5.115" y="2.53"/>
+        <point x="5.115" y="2.43"/>
+        <point x="5.115" y="2.33"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.electromechanical.PinHeader>
+      <id>d5ec4edd-7dc8-4738-b969-51af6b8e9a6e</id>
+      <name>PH19</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[3]/alphaPercent"/>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="4.815" y="1.125"/>
+        <point x="4.915" y="1.125"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>2</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>e06111e3-63f3-4ca0-93a0-764f8ed9eab0</id>
+      <name>PH20</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[2]/alphaPercent"/>
+      <orientation>_90</orientation>
+      <controlPoints>
+        <point x="4.42" y="1.135"/>
+        <point x="4.32" y="1.135"/>
+        <point x="4.22" y="1.135"/>
+        <point x="4.12" y="1.135"/>
+        <point x="4.02" y="1.135"/>
+        <point x="3.92" y="1.135"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>6</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>f6eab4bf-d892-4361-8f15-05a657bc9cfa</id>
+      <name>PH21</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="5.71" y="2.025"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>46c940f3-af94-4ac6-9bfd-cb71126a11b9</id>
+      <name>PH22</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="4.12" y="1.835"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>a136ec42-4738-4b61-b4a4-06c5344cda47</id>
+      <name>PH23</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="4.715" y="1.125"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="ff0000"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>074312fa-a934-450f-92c1-f058c8cfe0b5</id>
+      <name>PH24</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="5.22" y="1.13"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="ff0000"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>e3b61547-dcba-475f-97b0-eb62553d9012</id>
+      <name>PH25</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="3.905" y="1.835"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>94c66146-d0ec-49ac-9b5b-1115c03922d6</id>
+      <name>PH26</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[12]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="5.12" y="2.935"/>
+        <point x="5.12" y="2.835"/>
+        <point x="5.12" y="2.735"/>
+        <point x="5.12" y="2.635"/>
+        <point x="5.12" y="2.535"/>
+        <point x="5.12" y="2.435"/>
+        <point x="5.12" y="2.335"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>ffbb95ba-99fb-412a-828c-1dfc438d3821</id>
+      <name>PH27</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="4.02" y="1.735"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.shapes.Polygon>
+      <id>1e978d97-8795-4b14-be64-45e7ebae95e3</id>
+      <name>POLY1</name>
+      <alphaPercent reference="../../diylc.shapes.Polygon/alphaPercent"/>
+      <value></value>
+      <controlPoints>
+        <point x="5.37000001" y="1.21333333"/>
+        <point x="5.57500001" y="1.21333333"/>
+        <point x="5.57500001" y="0.98333333"/>
+        <point x="5.37500001" y="0.97833333"/>
+      </controlPoints>
+      <firstPoint x="5.37000001" y="1.21333333"/>
+      <secondPoint x="5.57500001" y="1.21333333"/>
+      <color hex="ffffff"/>
+      <borderColor hex="000000"/>
+      <borderThickness value="0.2" unit="mm"/>
+      <pointCount>_4</pointCount>
+    </diylc.shapes.Polygon>
+    <diylc.semiconductors.DIL__IC>
+      <id>dc06ccf1-4b95-4b96-aabe-eb6ab610cc89</id>
+      <name>IC5</name>
+      <alphaPercent reference="../../diylc.semiconductors.DIL__IC[4]/alphaPercent"/>
+      <value></value>
+      <orientation>_270</orientation>
+      <pinCount>_14</pinCount>
+      <pinSpacing value="2.18" unit="mm"/>
+      <rowSpacing value="22.5" unit="mm"/>
+      <controlPoints>
+        <point x="5.2" y="2.03"/>
+        <point x="5.285" y="2.03"/>
+        <point x="5.37" y="2.03"/>
+        <point x="5.455" y="2.03"/>
+        <point x="5.54" y="2.03"/>
+        <point x="5.625" y="2.03"/>
+        <point x="5.715" y="2.03"/>
+        <point x="5.2" y="1.145"/>
+        <point x="5.285" y="1.145"/>
+        <point x="5.37" y="1.145"/>
+        <point x="5.455" y="1.145"/>
+        <point x="5.54" y="1.145"/>
+        <point x="5.625" y="1.145"/>
+        <point x="5.715" y="1.145"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.electromechanical.PinHeader>
+      <id>84e6a1d0-80a2-402e-a1e5-d7f86bff66f5</id>
+      <name>PH28</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[4]/alphaPercent"/>
+      <orientation>_270</orientation>
+      <controlPoints>
+        <point x="5.195" y="2.04"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>1</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>4de3ac4c-5da3-4596-82b3-03adfb62f372</id>
+      <name>PH29</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <orientation>DEFAULT</orientation>
+      <controlPoints>
+        <point x="3.12" y="2.32"/>
+        <point x="3.12" y="2.42"/>
+        <point x="3.12" y="2.52"/>
+        <point x="3.12" y="2.62"/>
+        <point x="3.12" y="2.72"/>
+        <point x="3.12" y="2.82"/>
+        <point x="3.12" y="2.92"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>b4e81044-1419-4dd3-a4f3-d0b114c0e705</id>
+      <name>PH30</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[12]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="5.735" y="2.935"/>
+        <point x="5.735" y="2.835"/>
+        <point x="5.735" y="2.735"/>
+        <point x="5.735" y="2.635"/>
+        <point x="5.735" y="2.535"/>
+        <point x="5.735" y="2.435"/>
+        <point x="5.735" y="2.335"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.electromechanical.PinHeader>
+      <id>e5cb1cd3-2d97-4c4a-a1cc-9333fa16d780</id>
+      <name>PH18</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[12]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="3.105" y="1.73"/>
+        <point x="3.105" y="1.63"/>
+        <point x="3.105" y="1.53"/>
+        <point x="3.105" y="1.43"/>
+        <point x="3.105" y="1.33"/>
+        <point x="3.105" y="1.23"/>
+        <point x="3.105" y="1.13"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.semiconductors.DIL__IC>
+      <id>6033c15e-c459-4143-820b-17681c77039e</id>
+      <name>SAMD</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_14</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="15.27" unit="mm"/>
+      <controlPoints>
+        <point x="3.1" y="1.125"/>
+        <point x="3.1" y="1.225"/>
+        <point x="3.1" y="1.325"/>
+        <point x="3.1" y="1.425"/>
+        <point x="3.1" y="1.525"/>
+        <point x="3.1" y="1.625"/>
+        <point x="3.1" y="1.725"/>
+        <point x="3.7" y="1.125"/>
+        <point x="3.7" y="1.225"/>
+        <point x="3.7" y="1.325"/>
+        <point x="3.7" y="1.425"/>
+        <point x="3.7" y="1.525"/>
+        <point x="3.7" y="1.625"/>
+        <point x="3.7" y="1.725"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.electromechanical.PinHeader>
+      <id>4aae6d7b-dcad-467b-96ba-834e7cde49b2</id>
+      <name>PH31</name>
+      <alphaPercent reference="../../diylc.electromechanical.PinHeader[12]/alphaPercent"/>
+      <orientation>_180</orientation>
+      <controlPoints>
+        <point x="3.72" y="1.73"/>
+        <point x="3.72" y="1.63"/>
+        <point x="3.72" y="1.53"/>
+        <point x="3.72" y="1.43"/>
+        <point x="3.72" y="1.33"/>
+        <point x="3.72" y="1.23"/>
+        <point x="3.72" y="1.13"/>
+      </controlPoints>
+      <rowCount>1</rowCount>
+      <columnCount>7</columnCount>
+      <spacing value="0.1" unit="in"/>
+      <shrouded>false</shrouded>
+      <bodyColor hex="808080"/>
+      <shroudColor hex="595959"/>
+    </diylc.electromechanical.PinHeader>
+    <diylc.semiconductors.DIL__IC>
+      <id>17cd4fde-f20a-490f-9699-434b8885d344</id>
+      <name>IC4</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value>Plantower</value>
+      <orientation>DEFAULT</orientation>
+      <pinCount>_26</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="48.0" unit="mm"/>
+      <controlPoints>
+        <point x="3.12" y="2.02"/>
+        <point x="3.12" y="2.12"/>
+        <point x="3.12" y="2.22"/>
+        <point x="3.12" y="2.32"/>
+        <point x="3.12" y="2.42"/>
+        <point x="3.12" y="2.52"/>
+        <point x="3.12" y="2.62"/>
+        <point x="3.12" y="2.72"/>
+        <point x="3.12" y="2.82"/>
+        <point x="3.12" y="2.92"/>
+        <point x="3.12" y="3.02"/>
+        <point x="3.12" y="3.12"/>
+        <point x="3.12" y="3.22"/>
+        <point x="5.01" y="2.02"/>
+        <point x="5.01" y="2.12"/>
+        <point x="5.01" y="2.22"/>
+        <point x="5.01" y="2.32"/>
+        <point x="5.01" y="2.42"/>
+        <point x="5.01" y="2.52"/>
+        <point x="5.01" y="2.62"/>
+        <point x="5.01" y="2.72"/>
+        <point x="5.01" y="2.82"/>
+        <point x="5.01" y="2.92"/>
+        <point x="5.01" y="3.02"/>
+        <point x="5.01" y="3.12"/>
+        <point x="5.01" y="3.22"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.semiconductors.DIL__IC>
+      <id>1b4b21aa-b3b8-4440-8732-522e7f1cfc95</id>
+      <name>BME280</name>
+      <alphaPercent>
+        <value>100</value>
+      </alphaPercent>
+      <value></value>
+      <orientation>_270</orientation>
+      <pinCount>_12</pinCount>
+      <pinSpacing value="0.1" unit="in"/>
+      <rowSpacing value="0.3" unit="in"/>
+      <controlPoints>
+        <point x="3.92" y="1.43"/>
+        <point x="4.02" y="1.43"/>
+        <point x="4.12" y="1.43"/>
+        <point x="4.22" y="1.43"/>
+        <point x="4.32" y="1.43"/>
+        <point x="4.42" y="1.43"/>
+        <point x="3.92" y="1.13"/>
+        <point x="4.02" y="1.13"/>
+        <point x="4.12" y="1.13"/>
+        <point x="4.22" y="1.13"/>
+        <point x="4.32" y="1.13"/>
+        <point x="4.42" y="1.13"/>
+      </controlPoints>
+      <display>BOTH</display>
+      <bodyColor hex="808080"/>
+      <borderColor hex="595959"/>
+      <labelColor hex="ffffff"/>
+      <indentColor hex="595959"/>
+      <displayNumbers>NO</displayNumbers>
+    </diylc.semiconductors.DIL__IC>
+    <diylc.misc.PCBText>
+      <id>92eef0c0-1864-476c-833a-5353b6852dda</id>
+      <name>L2</name>
+      <point x="5.47333334" y="1.08166666"/>
+      <text>USB-C</text>
+      <font reference="../../diylc.misc.PCBText/font"/>
+      <color hex="000000"/>
+      <horizontalAlignment>CENTER</horizontalAlignment>
+      <verticalAlignment>CENTER</verticalAlignment>
+      <orientation>_270</orientation>
+      <layer>_1</layer>
+    </diylc.misc.PCBText>
+  </components>
+  <groups/>
+  <groupsEx/>
+  <lockedLayers/>
+  <lockedComponents/>
+  <hiddenLayers/>
+  <font name="Dialog.plain" size="14" style="0"/>
+</project>
